@@ -75,3 +75,4 @@ You could also donate:
 
 Ethereum/Binance Smart Chain/Polygon/Avalanche/etc address: 0xE882D838eF07e796bf6b19636931F143e3eC4Dc3
 <br /><br />
+If you have some questions, feel free to reach out.
